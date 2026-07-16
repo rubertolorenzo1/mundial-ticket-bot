@@ -26,10 +26,10 @@ jobs:
         env:
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-        run: python monitor.py
+        run: python mundial-ticket-bot/monitor.py
 
       - name: Guardar precios actualizados
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualizar precios [skip ci]"
-          file_pattern: prices.json
+          file_pattern: munidal-ticket-bot/prices.json
